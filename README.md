@@ -2,7 +2,7 @@
 
 A free, keyless? all-in-one script for Restaurant Tycoon 3. Fully updated for the latest "New Staff" update.
 
-AUTOFARM
+# AUTOFARM
 
 • Auto Cook + Instant Cook – every cooking step finishes instantly
 
@@ -20,27 +20,27 @@ AUTOFARM
 
 • Auto Catch Dine-and-Dash – teleports to the runner, catches them and brings you back
 
-CODES
+# CODES
 
 • Redeem All Valid Codes – pulls the newest codes from the web every time you click, and skips codes you already tried
 
-PLAYER
+# PLAYER
 
 • Anti-AFK (always on)
 
 • Infinite Jump [V], Noclip [N], WalkSpeed [C] with adjustable speed
 
-ESP & STATS
+# ESP & STATS
 
 • Player names + distance (see how far others are)
 
 • Restaurant Stats window – money, diamonds, playtime, dishes unlocked/boosted, total & current customers, restaurant value, tip chance, items built and item limits for any player in your server
 
-FIXES
+# FIXES
 
 • Fixes the staff freezing bug from the new update (workers stuck in one pose)
 
-HOW TO USE
+# HOW TO USE
 
 1. Join Restaurant Tycoon 3
 
